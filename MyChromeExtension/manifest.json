@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "提取链接并下载插件",
+  "version": "1.0",
+  "description": "爬取当前页面上的所有链接地址，去重后下载为 TXT 文件",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "提取链接"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

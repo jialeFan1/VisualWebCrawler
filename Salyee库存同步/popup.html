@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>读取页面文字</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 320px;
+      margin: 10px;
+    }
+    #content {
+      margin-top: 10px;
+      max-height: 300px;
+      overflow-y: auto;
+      border: 1px solid #ccc;
+      padding: 5px;
+    }
+    p {
+      font-size: 12px;
+      word-break: break-all;
+    }
+    input[type="text"] {
+      width: 100%;
+      box-sizing: border-box;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+  <button id="readBtn">读取当前页面文字</button>
+  <br/><br/>
+  <input type="file" id="fileInput" accept=".txt" />
+  <button id="processLinksBtn">处理链接（预览）</button>
+  <br/><br/>
+  <input type="text" id="patternInput" placeholder="请输入指定文本">
+  <button id="processLinksExtractBtn">处理链接并提取数字</button>
+  <br/><br/>
+  <button id="extractBtn">当前页面提取数字</button>
+  <br/><br/>
+  <button id="exportBtn">导出提取结果</button>
+  <div id="content"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
